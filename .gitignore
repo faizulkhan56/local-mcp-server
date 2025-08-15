@@ -1,0 +1,83 @@
+# --- Python bytecode / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments & local env files ---
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+.python-version
+
+# --- Packaging / build artifacts ---
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Test / coverage / hypothesis ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- Type checking / lint caches ---
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs & local dbs ---
+logs/
+*.log
+*.sqlite*
+*.db
+
+# --- Editor/IDE (VS Code / Windsurf / JetBrains) ---
+.vscode/
+.code-workspace
+.idea/
+.fleet/
+.ropeproject/
+.history/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Optional Node (if you add a small UI later) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- MCP / project data (keep sample data, ignore secrets) ---
+data/.cache/
+data/*secrets*.json
+data/*.local.json
+

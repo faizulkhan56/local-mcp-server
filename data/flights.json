@@ -1,0 +1,8 @@
+[
+    { "number": "FB101", "origin": "DHK", "destination": "KTM", "price": 120, "currency": "USD" },
+    { "number": "FB102", "origin": "DAC", "destination": "KTM", "price": 115, "currency": "USD" },
+    { "number": "FB201", "origin": "DAC", "destination": "DEL", "price":  90, "currency": "USD" },
+    { "number": "FB202", "origin": "DEL", "destination": "DAC", "price":  95, "currency": "USD" },
+    { "number": "FB301", "origin": "SIN", "destination": "DEL", "price": 210, "currency": "USD" }
+  ]
+  

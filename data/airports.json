@@ -1,0 +1,8 @@
+{
+    "DHK": { "name": "BGD DHK", "city": "Dhaka", "country": "Bangladesh", "iata": "DHK", "timezone": "Asia/Dhaka" },
+    "DAC": { "name": "Hazrat Shahjalal International Airport", "city": "Dhaka", "country": "Bangladesh", "iata": "DAC", "timezone": "Asia/Dhaka" },
+    "KTM": { "name": "Tribhuvan International Airport", "city": "Kathmandu", "country": "Nepal", "iata": "KTM", "timezone": "Asia/Kathmandu" },
+    "DEL": { "name": "Indira Gandhi International Airport", "city": "Delhi", "country": "India", "iata": "DEL", "timezone": "Asia/Kolkata" },
+    "SIN": { "name": "Singapore Changi Airport", "city": "Singapore", "country": "Singapore", "iata": "SIN", "timezone": "Asia/Singapore" }
+  }
+  
